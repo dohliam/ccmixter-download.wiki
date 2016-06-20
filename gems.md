@@ -1,0 +1,25 @@
+A list of amazing tracks (in any genre) found using the ccmixter_download tool. In no particular order.
+
+Track title | Artist | Download
+----------- | ------ | --------
+_[Ice Cream Dreams](http://ccmixter.org/files/VJ_Memes/35612)_ | **[Jeris](http://ccmixter.org/people/VJ_Memes)** | [mp3](http://ccmixter.org/content/VJ_Memes/VJ_Memes_-_Ice_Cream_Dreams_1.mp3)
+_[Brown And Gold](http://ccmixter.org/files/drunknmunkey666/22914)_ | **[Karma Cowboy](http://ccmixter.org/people/drunknmunkey666)** | [mp3](http://ccmixter.org/content/drunknmunkey666/drunknmunkey666_-_Brown_And_Gold.mp3)
+_[Imperfect World-Jazz Ballad](http://ccmixter.org/files/VJ_Memes/32009)_ | **[Jeris](http://ccmixter.org/people/VJ_Memes)** | [mp3](http://ccmixter.org/content/VJ_Memes/VJ_Memes_-_Imperfect_World-Jazz_Ballad.mp3)
+_[陈兴瑜 - 爱只是传说](http://ccmixter.org/files/djmosen/30495)_ | **[djmosen](http://ccmixter.org/people/djmosen)** | [mp3](http://ccmixter.org/content/djmosen/djmosen_-_-_2011.mp3)
+_[Ya Ghaly](http://ccmixter.org/files/Reiswerk/49472)_ | **[reiswerk](http://ccmixter.org/people/Reiswerk)** | [mp3](http://ccmixter.org/content/Reiswerk/Reiswerk_-_Ya_Ghaly.mp3)
+_[Sing Like A Bird^!^](http://ccmixter.org/files/Loveshadow/51244)_ | **[Loveshadow](http://ccmixter.org/people/Loveshadow)** | [mp3](http://ccmixter.org/content/Loveshadow/Loveshadow_-_Sing_Like_A_Bird_.mp3)
+_[Hands Up (cdk Island Mix)](http://ccmixter.org/files/cdk/39541)_ | **[cdk](http://ccmixter.org/people/cdk)** | [mp3](http://ccmixter.org/content/cdk/cdk_-_Hands_Up_(cdk_Island_Mix).mp3)
+_[Rain in Vancouver](http://ccmixter.org/files/teru/13984)_ | **[teru](http://ccmixter.org/people/teru)** | [mp3](http://ccmixter.org/content/teru/teru_-_Rain_in_Vancouver.mp3)
+_[Tigers Below](http://ccmixter.org/files/NiGiD/48879)_ | **[Martijn de Boer (NiGiD)](http://ccmixter.org/people/NiGiD)** | [mp3](http://ccmixter.org/content/NiGiD/NiGiD_-_Tigers_Below.mp3)
+_[adventure in babylon](http://ccmixter.org/files/latopa_zm/48631)_ | **[latopa](http://ccmixter.org/people/latopa_zm)** | [mp3](http://ccmixter.org/content/latopa_zm/latopa_zm_-_adventure_in_babylon.mp3)
+_[Test Drive](http://ccmixter.org/files/Zapac/26047)_ | **[Zapac](http://ccmixter.org/people/Zapac)** | [mp3](http://ccmixter.org/content/Zapac/Zapac_-_Test_Drive.mp3)
+_[I Miss You (Orchestral)](http://ccmixter.org/files/Zapac/31428)_ | **[Zapac](http://ccmixter.org/people/Zapac)** | [mp3](http://ccmixter.org/content/Zapac/Zapac_-_I_Miss_You_(Orchestral).mp3)
+_[They're coming...](http://ccmixter.org/files/Zapac/33647)_ | **[Zapac](http://ccmixter.org/people/Zapac)** | [mp3](http://ccmixter.org/content/Zapac/Zapac_-_They_re_coming....mp3)
+_[Ground War (orchestral)](http://ccmixter.org/files/Zapac/31764)_ | **[Zapac](http://ccmixter.org/people/Zapac)** | [mp3](http://ccmixter.org/content/Zapac/Zapac_-_Ground_War_(orchestral).mp3)
+_[Ana (cinematrik's smooth dub)](http://ccmixter.org/files/hisboyelroy/9184)_ | **[cinematrik](http://ccmixter.org/people/hisboyelroy)** | [mp3](http://ccmixter.org/contests/vieux/hisboyelroy/vieux_-_hisboyelroy_-_Ana_(cinematrik_s_smooth_dub).mp3)
+_[Below (frozen in time mix)](http://ccmixter.org/files/hisboyelroy/1544)_ | **[cinematrik](http://ccmixter.org/people/hisboyelroy)** | [mp3](http://ccmixter.org/contests/magnatune/hisboyelroy/magnatune_-_hisboyelroy_-_Below_(frozen_in_time_mix).mp3)
+_[Noite de Carnaval (cinematrik soundscape)](http://ccmixter.org/files/hisboyelroy/5792)_ | **[cinematrik](http://ccmixter.org/people/hisboyelroy)** | [mp3](http://ccmixter.org/contests/crammed/hisboyelroy/crammed_-_hisboyelroy_-_Noite_de_Carnaval_(cinematrik_soundscape).mp3)
+_[The ONE](http://ccmixter.org/files/Loveshadow/39907)_ | **[Loveshadow](http://ccmixter.org/people/Loveshadow)** | [mp3](http://ccmixter.org/content/Loveshadow/Loveshadow_-_The_ONE.mp3)
+_[Red Light](http://ccmixter.org/files/Nethis/38236)_ | **[Nethis](http://ccmixter.org/people/Nethis)** | [mp3](http://ccmixter.org/content/Nethis/Nethis_-_Red_Light.mp3)
+_[Short Fuses Burn Long Bridges (bill berry mix)](http://ccmixter.org/files/williamberry/13790)_ | **[William Berry](http://ccmixter.org/people/williamberry)** | [mp3](http://ccmixter.org/content/williamberry/williamberry_-_Short_Fuses_Burn_Long_Bridges_(bill_berry_mix).mp3)
+_[Recall](http://ccmixter.org/files/mindmapthat/43022)_ | **[Kara Square](http://ccmixter.org/people/mindmapthat)** | [mp3](http://ccmixter.org/content/mindmapthat/mindmapthat_-_Recall.mp3)
