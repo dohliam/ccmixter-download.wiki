@@ -23,3 +23,4 @@ _[The ONE](http://ccmixter.org/files/Loveshadow/39907)_ | **[Loveshadow](http://
 _[Red Light](http://ccmixter.org/files/Nethis/38236)_ | **[Nethis](http://ccmixter.org/people/Nethis)** | [mp3](http://ccmixter.org/content/Nethis/Nethis_-_Red_Light.mp3)
 _[Short Fuses Burn Long Bridges (bill berry mix)](http://ccmixter.org/files/williamberry/13790)_ | **[William Berry](http://ccmixter.org/people/williamberry)** | [mp3](http://ccmixter.org/content/williamberry/williamberry_-_Short_Fuses_Burn_Long_Bridges_(bill_berry_mix).mp3)
 _[Recall](http://ccmixter.org/files/mindmapthat/43022)_ | **[Kara Square](http://ccmixter.org/people/mindmapthat)** | [mp3](http://ccmixter.org/content/mindmapthat/mindmapthat_-_Recall.mp3)
+_[Youth in Asia](http://ccmixter.org/files/mcjackinthebox/9339)_ | **[MC Jack in the Box](http://ccmixter.org/people/mcjackinthebox)** | [mp3](http://ccmixter.org/content/mcjackinthebox/mcjackinthebox_-_Youth_in_Asia.mp3)
