@@ -39,3 +39,4 @@ _[The Long Goodbye](http://ccmixter.org/files/flatwound/14476)_ | **[John Pazdan
 _[Elijah Lucian vs Shannon Hurley - Life is Strange](http://ccmixter.org/files/elijahlucian/30772)_ | **[Elijah Lucian](http://ccmixter.org/people/elijahlucian)** | [mp3](http://ccmixter.org/content/elijahlucian/elijahlucian_-_Elijah_Lucian_vs_Shannon_Hurley_-_Life_is_Strange.mp3)
 _[Alm](http://ccmixter.org/files/gurdonark/41296)_ | **[gurdonark](http://ccmixter.org/people/gurdonark)** | [mp3](http://ccmixter.org/content/gurdonark/gurdonark_-_Alm.mp3)
 _[anna](http://ccmixter.org/files/bridges/15198)_ | **[bridges](http://ccmixter.org/people/bridges)** | [mp3](http://ccmixter.org/content/bridges/bridges_-_anna.mp3)
+_[Music For Mathletes Mix - Effects](http://ccmixter.org/files/SamColson/16908)_ | **[SamColson](http://ccmixter.org/people/SamColson)** | [mp3](http://ccmixter.org/content/SamColson/SamColson_-_Music_For_Mathletes_Mix_-_Effects.mp3)
