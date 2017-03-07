@@ -40,3 +40,4 @@ _[Elijah Lucian vs Shannon Hurley - Life is Strange](http://ccmixter.org/files/e
 _[Alm](http://ccmixter.org/files/gurdonark/41296)_ | **[gurdonark](http://ccmixter.org/people/gurdonark)** | [mp3](http://ccmixter.org/content/gurdonark/gurdonark_-_Alm.mp3)
 _[anna](http://ccmixter.org/files/bridges/15198)_ | **[bridges](http://ccmixter.org/people/bridges)** | [mp3](http://ccmixter.org/content/bridges/bridges_-_anna.mp3)
 _[Music For Mathletes Mix - Effects](http://ccmixter.org/files/SamColson/16908)_ | **[SamColson](http://ccmixter.org/people/SamColson)** | [mp3](http://ccmixter.org/content/SamColson/SamColson_-_Music_For_Mathletes_Mix_-_Effects.mp3)
+_[pool of love](http://ccmixter.org/files/kris_sky/55664)_ | **[kris_sky](http://ccmixter.org/people/kris_sky)** | ([mp3](http://ccmixter.org/content/kris_sky/kris_sky_-_pool_of_love.mp3))
